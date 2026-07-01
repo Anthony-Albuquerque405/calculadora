@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Calculadora — Aplicação Next.js + TypeScript
 
-## Getting Started
+## Descrição
 
-First, run the development server:
+Projeto simples de calculadora desenvolvido com Next.js e TypeScript. Fornece uma interface limpa e responsiva para operações aritméticas básicas, com componentes reutilizáveis e lógica separada em utilitários.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Funcionalidades principais
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Operações básicas: soma, subtração, multiplicação e divisão
+- Interface responsiva com tema claro/escuro
+- Componentização: `header`, `footer` e `calculator`
+- Lógica da calculadora isolada em utilitários reutilizáveis
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tecnologias
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js
+- React
+- TypeScript
+- CSS (módulos / global)
 
-## Learn More
+## Estrutura do projeto (resumida)
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app/` — entradas e rotas principais
+- `src/app/components/calculator.tsx` — componente principal da calculadora
+- `src/app/components/utils/calculatorFunction.ts` — funções de cálculo
+- `src/app/components/header.tsx` e `footer.tsx` — layout e rodapé
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Como executar (desenvolvimento)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Instale as dependências:
 
-## Deploy on Vercel
+   npm install
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. Rode em modo de desenvolvimento:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   npm run dev
+
+3. Build para produção:
+
+   npm run build
+   npm start
+
+## Licença
+
+Projeto aberto — use conforme preferir.
